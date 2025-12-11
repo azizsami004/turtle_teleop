@@ -1,0 +1,22 @@
+running egg_info
+writing ../../build/arduino_turtle_teleop/arduino_turtle_teleop.egg-info/PKG-INFO
+writing dependency_links to ../../build/arduino_turtle_teleop/arduino_turtle_teleop.egg-info/dependency_links.txt
+writing entry points to ../../build/arduino_turtle_teleop/arduino_turtle_teleop.egg-info/entry_points.txt
+writing requirements to ../../build/arduino_turtle_teleop/arduino_turtle_teleop.egg-info/requires.txt
+writing top-level names to ../../build/arduino_turtle_teleop/arduino_turtle_teleop.egg-info/top_level.txt
+reading manifest file '../../build/arduino_turtle_teleop/arduino_turtle_teleop.egg-info/SOURCES.txt'
+writing manifest file '../../build/arduino_turtle_teleop/arduino_turtle_teleop.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+creating /home/abdul/Desktop/ros/arduino_turtle_ws/install/arduino_turtle_teleop/share/arduino_turtle_teleop/launch
+copying launch/turtle_launch.py -> /home/abdul/Desktop/ros/arduino_turtle_ws/install/arduino_turtle_teleop/share/arduino_turtle_teleop/launch
+running install_egg_info
+removing '/home/abdul/Desktop/ros/arduino_turtle_ws/install/arduino_turtle_teleop/lib/python3.10/site-packages/arduino_turtle_teleop-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/arduino_turtle_teleop/arduino_turtle_teleop.egg-info to /home/abdul/Desktop/ros/arduino_turtle_ws/install/arduino_turtle_teleop/lib/python3.10/site-packages/arduino_turtle_teleop-0.0.0-py3.10.egg-info
+running install_scripts
+Installing command_receiver script to /home/abdul/Desktop/ros/arduino_turtle_ws/install/arduino_turtle_teleop/lib/arduino_turtle_teleop
+Installing command_sender script to /home/abdul/Desktop/ros/arduino_turtle_ws/install/arduino_turtle_teleop/lib/arduino_turtle_teleop
+writing list of installed files to '/home/abdul/Desktop/ros/arduino_turtle_ws/build/arduino_turtle_teleop/install.log'

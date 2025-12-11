@@ -1,0 +1,4 @@
+[console_scripts]
+command_receiver = arduino_turtle_teleop.command_receiver:main
+command_sender = arduino_turtle_teleop.command_sender:main
+
