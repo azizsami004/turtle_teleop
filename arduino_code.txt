@@ -1,0 +1,43 @@
+const int forwardButton = 5;
+const int rightButton = 6;
+const int backButton = 4;
+const int leftButton = 7;
+
+
+int f_state = 0, r_state = 0, b_state = 0, l_state = 0;
+ 
+ 
+void setup()
+{
+  pinMode(forwardButton, INPUT);
+  pinMode(rightButton, INPUT);
+  pinMode(leftButton, INPUT);
+  pinMode(backButton, INPUT);
+  Serial.begin(9600);
+}
+
+
+void loop()
+{
+  f_state = digitalRead(forwardButton);
+  b_state = digitalRead(backButton);
+  r_state = digitalRead(rightButton);
+  l_state = digitalRead(leftButton);
+ 
+  if(f_state) {
+    Serial.println("w");
+  }
+  else if(b_state) {
+    Serial.println("s");
+  }
+  else if(r_state) {
+    Serial.println("d");
+  }
+  else if(l_state) {
+    Serial.println("a");
+  }
+
+
+  delay(1000);
+}
+
